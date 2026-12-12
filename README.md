@@ -24,4 +24,3 @@ Storage in MB: 2560.0
 
 ## Author Information
 *   **Student Name:** M. Rafay Khan
-*   **CMS ID:** 584056
